@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <strong>Exprogramador, ciberseguridad y hater de java</strong><br>
+  <strong>Exprogramador, ciberseguridad y Hater #1 de java</strong><br>
 </p>
 
 <p align="center">
